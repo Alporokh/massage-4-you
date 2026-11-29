@@ -1468,7 +1468,7 @@ body.bkm-open { overflow: hidden; }
 .cert__cap {
   display: block; text-align: center; margin-top: 22px; padding-top: 18px;
   border-top: 1px solid rgba(46, 75, 55, .12);
-  font-size: 11.5px; line-height: 1.6; letter-spacing: .14em; text-transform: uppercase; color: var(--faint);
+  font-size: 11.5px; line-height: 1.6; letter-spacing: .14em; text-transform: uppercase; color: var(--muted);
 }
 .cert__cap span {
   display: block; margin-bottom: 4px; color: var(--ink);

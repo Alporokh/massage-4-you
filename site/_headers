@@ -29,3 +29,10 @@
 /fonts/*
   Cache-Control: public, max-age=31536000, immutable
   Access-Control-Allow-Origin: *
+
+# Media for automated social posting (n8n reads manifest.json and hands these
+# URLs to Instagram). noindex keeps every file out of Google even if a URL
+# leaks. Google has to be allowed to fetch a file to see this header, so the
+# folder should not also be disallowed in robots.txt.
+/media-ig-3f20e0/*
+  X-Robots-Tag: noindex, nofollow, noarchive
