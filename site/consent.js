@@ -1,20 +1,29 @@
 /* Massage 4 You - GDPR / ePrivacy consent.
 
-   Analytics runs on Google Consent Mode v2: the Google tag loads on every page,
-   but every storage type is declared denied before it does, so it writes no
-   cookies and records no visit until an affirmative choice is made here. This
-   file flips analytics_storage to granted on accept.
+Google Consent Mode v2: the Google tag loads on every page, but every storage
+type is declared denied before it does, so it writes no cookies and records no
+visit until an affirmative choice is made here.
 
-   The parking mechanism below is still live for anything added later: a script
-   written as <script type="text/plain" data-cc="category"> is never executed by
-   the browser and is rewritten into a real script only once that category is
-   accepted. Nothing is parked at the moment. */
+Two non-essential categories:
+  analytics  - flips analytics_storage (GA4 statistics)
+  marketing  - flips ad_storage and ad_user_data, which is all Google Ads
+               needs to receive conversions from GA4. ad_personalization
+               (remarketing) stays denied for everyone: the studio only
+               measures ads, and the privacy policy promises no remarketing.
+
+The storage key is v2: choices saved under v1 only covered analytics, so every
+visitor is asked once more and can give or refuse marketing consent.
+
+The parking mechanism below is still live for anything added later: a script
+written as <script type="text/plain" data-cc="category"> is never executed by
+the browser and is rewritten into a real script only once that category is
+accepted. Nothing is parked at the moment. */
 (function () {
   'use strict';
 
-  var KEY = 'cc_consent_v1';
-  var MAX_AGE_DAYS = 180;              // re-ask twice a year
-  var CATEGORIES = ['analytics'];      // the only non-essential category in use
+  var KEY = 'cc_consent_v2';
+  var MAX_AGE_DAYS = 180; // re-ask twice a year
+  var CATEGORIES = ['analytics', 'marketing'];
 
   var banner, overlay, lastFocus = null;
 
@@ -29,7 +38,7 @@
 
   function write(consent) {
     try {
-      localStorage.setItem(KEY, JSON.stringify({ ts: Date.now(), version: 1, consent: consent }));
+      localStorage.setItem(KEY, JSON.stringify({ ts: Date.now(), version: 2, consent: consent }));
     } catch (e) { /* storage blocked - banner simply reappears */ }
   }
 
@@ -48,20 +57,29 @@
   }
 
   // The tag is already loaded and sitting at denied; this is what turns
-  // collection on. Without it an accepted banner would change nothing.
+  // collection on. Without the ad_* signals Google Ads receives no
+  // conversions from GA4, even when GA4 itself records them.
   function tellGoogle(consent) {
     if (typeof gtag !== 'function') return;
-    gtag('consent', 'update', { analytics_storage: consent.analytics ? 'granted' : 'denied' });
+    var ads = consent.marketing ? 'granted' : 'denied';
+    gtag('consent', 'update', {
+      analytics_storage: consent.analytics ? 'granted' : 'denied',
+      ad_storage: ads,
+      ad_user_data: ads,
+      ad_personalization: 'denied'
+    });
+  }
+
+  function syncBoxes(consent) {
+    CATEGORIES.forEach(function (k) {
+      var box = document.getElementById('cc-' + k);
+      if (box) box.checked = !!(consent && consent[k]);
+    });
   }
 
   function apply(consent, persist) {
     if (persist) write(consent);
-    // Keep the checkbox in step with the decision. Reopening the panel already
-    // re-reads the stored choice, so nothing depends on this today - but that
-    // makes correctness rest on a second code path repairing the first, and
-    // anything else that reads the box would read it stale.
-    var box = document.getElementById('cc-analytics');
-    if (box) box.checked = !!consent.analytics;
+    syncBoxes(consent);
     tellGoogle(consent);
     activate(consent);
   }
@@ -86,6 +104,15 @@
     return c;
   }
 
+  function fromBoxes() {
+    var c = {};
+    CATEGORIES.forEach(function (k) {
+      var box = document.getElementById('cc-' + k);
+      c[k] = !!(box && box.checked);
+    });
+    return c;
+  }
+
   function boot() {
     banner = document.getElementById('cc-banner');
     overlay = document.getElementById('cc-overlay');
@@ -104,14 +131,12 @@
       if (!t) return;
       e.preventDefault();
       var saved = read();
-      var box = document.getElementById('cc-analytics');
-      if (box) box.checked = !!(saved && saved.consent.analytics);
+      syncBoxes(saved && saved.consent);
       open();
     });
 
     document.getElementById('cc-save').addEventListener('click', function () {
-      var box = document.getElementById('cc-analytics');
-      apply({ analytics: !!(box && box.checked) }, true); close();
+      apply(fromBoxes(), true); close();
     });
 
     // Esc closes only once a choice exists - otherwise there is nothing to fall back on

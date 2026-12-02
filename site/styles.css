@@ -1049,6 +1049,9 @@ a.hub-card:hover .hub-card__go { transform: translateX(4px); }
 .cc-overlay[data-open] { display: block; }
 .cc {
   position: fixed; z-index: 9999; inset-inline: 0; bottom: 0; display: none;
+  /* three categories make the panel tall; on a short phone it scrolls
+     instead of pushing its title off the top of the screen */
+  max-height: 100vh; max-height: 100dvh; overflow-y: auto; overscroll-behavior: contain;
   background: var(--cream); color: var(--ink); border-top: 1px solid rgba(46,75,55,.18);
   box-shadow: 0 -18px 48px -28px rgba(23,31,25,.7);
 }
