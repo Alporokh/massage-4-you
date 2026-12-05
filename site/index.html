@@ -68,6 +68,7 @@
   <link rel="preload" href="fonts/jost-300-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/cormorant-garamond-500-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="xmas-ice.css">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -285,7 +286,7 @@
   </header>
 
   <!-- ============ HERO ============ -->
-  <section id="top" class="hero">
+  <section id="top" class="hero hero--xmas">
     <!-- The LCP element. It must not be reached through an onerror fallback:
          a missing first src costs a whole round trip before the real image can
          even start downloading. Swap this src when a new studio photo lands. -->
@@ -295,16 +296,20 @@
       <img decoding="async" fetchpriority="high" class="hero__img" src="images/hero.jpg" alt="Gabinet Massage 4 You w Poznaniu - stoły do masażu dla dwojga">
     </picture>
     <div class="hero__scrim"></div>
+    <!-- Christmas 2026: white icicle mosaic over the photo (xmas-ice.js).
+         The pre-Christmas hero text is in commit 169015d. -->
+    <canvas class="hero__ice" aria-hidden="true" data-ice-mosaic data-cover="0.6" data-icicles="0" data-pixel-size="5" data-opacity="1" data-speed="0.8"></canvas>
     <div class="hero__body">
-      <p class="hero__kicker">Studio masażu · Poznań</p>
-      <h1>Masaż Poznań - salon masażu na&nbsp;<i>Jeżycach</i></h1>
-      <p class="hero__slogan">Chwila spokoju, której&nbsp;potrzebuje Twoje ciało</p>
-      <p class="hero__text">Profesjonalny masaż w Poznaniu - relaksacyjny, zdrowotny i tajski, w kameralnym gabinecie na Jeżycach. Indywidualne podejście do każdego ciała.</p>
+      <h1><span class="hero__kicker">Masaż Poznań · Jeżyce</span>Podaruj spokój <i>na Święta</i></h1>
+      <p class="hero__text">Voucher na masaż to prezent, który naprawdę odpręża. Wybierz kwotę albo konkretny zabieg, a my zadbamy o resztę w naszym kameralnym studiu w Poznaniu.</p>
+      <ul class="hero__chips">
+        <li>Masaż dla dwojga od 320 zł</li>
+        <li>Masaż relaksacyjny od 170 zł</li>
+        <li>Masaż Kobido od 180 zł</li>
+      </ul>
       <div class="hero__actions cta3">
-        <a href="#rezerwacja" class="btn btn--solid" data-book data-placement="hero">Zarezerwuj</a>
-        <a href="https://wa.me/48533681901" class="btn btn--ghost" target="_blank" rel="noopener" data-placement="hero">WhatsApp</a>
-        <a href="tel:+48533681901" class="btn btn--ghost" data-placement="hero" aria-label="Zadzwoń +48 533 681 901">Zadzwoń</a>
-        <a class="cta3__alt cta3__alt--light" href="#mapa" data-placement="hero">Zobacz na mapie &rarr;</a>
+        <a href="voucher-na-masaz-poznan" class="btn btn--solid" data-placement="hero">Kup voucher świąteczny</a>
+        <a href="#rezerwacja" class="btn btn--ghost" data-book data-placement="hero">Zarezerwuj masaż</a>
       </div>
     </div>
     <div class="hero__hours">
@@ -1116,6 +1121,7 @@
   </section>
 
   <script src="script.js"></script>
+  <script src="xmas-ice.js" defer></script>
   <!-- ============ COOKIE CONSENT ============ -->
   <div class="cc-overlay" id="cc-overlay"></div>
   <div class="cc" id="cc-banner" role="dialog" aria-modal="true" aria-labelledby="cc-title" aria-describedby="cc-desc">

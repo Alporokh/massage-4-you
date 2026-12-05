@@ -1,0 +1,36 @@
+/* Christmas 2026 hero additions, homepage only. Remove after the holidays
+   together with xmas-ice.js and the canvas in the hero (see memory note). */
+
+/* the mosaic sits over the photo and scrim, under the text */
+.hero__ice {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+  z-index: 1; pointer-events: none;
+}
+
+/* "Masaż Poznań · Jeżyce" stays inside the H1 as its small top line,
+   styled like the kicker it replaces */
+.hero h1 .hero__kicker {
+  display: block; font-family: var(--sans, 'Jost', sans-serif); font-weight: 400;
+  font-size: 13px; line-height: 1.4; letter-spacing: .28em; text-transform: uppercase;
+  margin: 0 0 26px; opacity: .9;
+}
+.hero--xmas h1 i { color: #F1DDB4; }
+.hero--xmas .hero__text { margin: 26px 0 22px; }
+
+.hero__chips {
+  display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 34px; padding: 0; list-style: none;
+}
+.hero__chips li {
+  padding: 8px 16px; border-radius: 100px; font-size: 14px; letter-spacing: .02em;
+  border: 1px solid rgba(246, 243, 236, .45); background: rgba(23, 31, 25, .32);
+  -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px);
+}
+
+@media (max-width: 860px) {
+  /* room for the fixed header plus the icicles: on short phones the hero
+     grows taller instead of sliding its first line under the header */
+  .hero--xmas { padding-top: 150px; }
+  .hero h1 .hero__kicker { font-size: 12px; margin-bottom: 18px; }
+  .hero__chips li { font-size: 13px; padding: 7px 13px; }
+  .hero__chips { margin-bottom: 26px; }
+}
