@@ -1169,6 +1169,11 @@ a.hub-card:hover .hub-card__go { transform: translateX(4px); }
 .team__lead { margin: 22px auto 0; max-width: 600px; }
 .ptab__name a { color: inherit; text-decoration: none; border-bottom: 1px solid rgba(192,139,78,.5); }
 .ptab__name a:hover { border-bottom-color: currentColor; }
+.sv-price__t a { color: inherit; text-decoration: none; border-bottom: 1px solid rgba(192,139,78,.5); }
+.sv-price__t a:hover { border-bottom-color: currentColor; }
+/* couples comparison: long "who it is for" text wraps, the price stays on one line */
+.sv-compare.sv-compare--couples td:nth-child(2) { white-space: normal; }
+.sv-compare.sv-compare--couples td:nth-child(4) { white-space: nowrap; }
 
 /* Long-form copy block on service pages */
 .sv-long { max-width: 760px; }
