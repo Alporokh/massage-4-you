@@ -712,6 +712,10 @@ a.ptab__opt:focus-visible { outline: 2px solid var(--accent); outline-offset: 3p
 /* Honeypot: off-screen rather than display:none, since some bots skip fields
    that are not rendered at all. */
 .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+/* voucher form: value of the voucher next to the quantity */
+.voucher-total { justify-content: flex-end; }
+.voucher-total__l { font-size: 11px; letter-spacing: .18em; text-transform: uppercase; color: var(--faint); }
+.voucher-total__v { font-family: var(--serif); font-size: 30px; line-height: 1.2; color: var(--ink); padding: 8px 0 6px; }
 .form__status { grid-column: 1 / -1; margin: 0; font-size: 14.5px; line-height: 1.6; }
 .form__status:empty { display: none; }
 .form__status--ok { color: var(--ink); border-left: 2px solid var(--accent); padding-left: 14px; }

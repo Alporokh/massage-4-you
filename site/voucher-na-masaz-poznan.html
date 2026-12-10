@@ -420,16 +420,115 @@
           <input id="bk-email" name="email" type="email" autocomplete="email" placeholder="anna@example.com">
         </div>
         <div class="field field--full">
-          <label for="bk-amount">Kwota</label>
+          <label for="bk-amount">Zabieg na voucherze</label>
           <select id="bk-amount" name="amount">
-            <option value="170">170 zł - Masaż relaksacyjny całego ciała - 60 min</option>
-            <option value="220">220 zł - Masaż relaksacyjny całego ciała - 80 min</option>
-            <option value="240">240 zł - Masaż zdrowotny całego ciała - 80 min</option>
-            <option value="320">320 zł - Masaż dla dwojga relaksacyjny - 60 min</option>
-            <option value="460">460 zł - Masaż dla dwojga relaksacyjny - 90 min</option>
-            <option value="640">640 zł - Masaż dla dwojga relaksacyjny - 120 min</option>
+            <optgroup label="Masaże ciała">
+              <option value="Masaż relaksacyjny całego ciała - 60 min" data-price="170" data-kwota="170">Masaż relaksacyjny całego ciała - 60 min - 170 zł</option>
+              <option value="Masaż relaksacyjny całego ciała - 80 min" data-price="220" data-kwota="220">Masaż relaksacyjny całego ciała - 80 min - 220 zł</option>
+              <option value="Masaż relaksacyjny całego ciała - 90 min" data-price="240">Masaż relaksacyjny całego ciała - 90 min - 240 zł</option>
+              <option value="Masaż relaksacyjny całego ciała - 120 min" data-price="330">Masaż relaksacyjny całego ciała - 120 min - 330 zł</option>
+              <option value="Masaż zdrowotny całego ciała - 60 min" data-price="190">Masaż zdrowotny całego ciała - 60 min - 190 zł</option>
+              <option value="Masaż zdrowotny całego ciała - 80 min" data-price="240" data-kwota="240">Masaż zdrowotny całego ciała - 80 min - 240 zł</option>
+              <option value="Masaż zdrowotny całego ciała - 90 min" data-price="270">Masaż zdrowotny całego ciała - 90 min - 270 zł</option>
+              <option value="Masaż zdrowotny całego ciała - 120 min" data-price="370">Masaż zdrowotny całego ciała - 120 min - 370 zł</option>
+              <option value="Masaż tkanek głębokich - 40 min" data-price="140">Masaż tkanek głębokich - 40 min - 140 zł</option>
+              <option value="Masaż tkanek głębokich - 60 min" data-price="200">Masaż tkanek głębokich - 60 min - 200 zł</option>
+              <option value="Masaż tkanek głębokich - 80 min" data-price="250">Masaż tkanek głębokich - 80 min - 250 zł</option>
+              <option value="Masaż tkanek głębokich - 90 min" data-price="280">Masaż tkanek głębokich - 90 min - 280 zł</option>
+              <option value="Masaż sportowy - 60 min" data-price="190">Masaż sportowy - 60 min - 190 zł</option>
+              <option value="Masaż sportowy - 80 min" data-price="240">Masaż sportowy - 80 min - 240 zł</option>
+              <option value="Masaż sportowy - 90 min" data-price="270">Masaż sportowy - 90 min - 270 zł</option>
+              <option value="Masaż drenażu limfatycznego - 60 min" data-price="170">Masaż drenażu limfatycznego - 60 min - 170 zł</option>
+              <option value="Masaż drenażu limfatycznego - 80 min" data-price="220">Masaż drenażu limfatycznego - 80 min - 220 zł</option>
+              <option value="Masaż kamieniami gorącymi - 60 min" data-price="180">Masaż kamieniami gorącymi - 60 min - 180 zł</option>
+              <option value="Masaż kamieniami gorącymi - 80 min" data-price="230">Masaż kamieniami gorącymi - 80 min - 230 zł</option>
+              <option value="Masaż na 4 ręce - pakiet 60 min" data-price="330">Masaż na 4 ręce - pakiet 60 min - 330 zł</option>
+              <option value="Masaż relaksacyjny ciała + twarzy - 120 min" data-price="330">Masaż relaksacyjny ciała + twarzy - 120 min - 330 zł</option>
+              <option value="Masaż relaksacyjny ciała + twarzy - 140 min" data-price="380">Masaż relaksacyjny ciała + twarzy - 140 min - 380 zł</option>
+              <option value="Masaż pleców - 30 min" data-price="90">Masaż pleców - 30 min - 90 zł</option>
+              <option value="Masaż pleców - 45 min" data-price="130">Masaż pleców - 45 min - 130 zł</option>
+              <option value="Masaż pleców - 60 min" data-price="170">Masaż pleców - 60 min - 170 zł</option>
+              <option value="Masaż karku - 30 min" data-price="90">Masaż karku - 30 min - 90 zł</option>
+              <option value="Masaż karku + głowa - 40 min" data-price="120">Masaż karku + głowa - 40 min - 120 zł</option>
+              <option value="Masaż biurowy - 50 min" data-price="140">Masaż biurowy - 50 min - 140 zł</option>
+              <option value="Masaż stóp klasyczny - 20 min" data-price="70">Masaż stóp klasyczny - 20 min - 70 zł</option>
+            </optgroup>
+            <optgroup label="Masaże dla dwojga">
+              <option value="Masaż dla dwojga relaksacyjny - 60 min" data-price="320" data-kwota="320">Masaż dla dwojga relaksacyjny - 60 min - 320 zł</option>
+              <option value="Masaż dla dwojga relaksacyjny - 80 min" data-price="420">Masaż dla dwojga relaksacyjny - 80 min - 420 zł</option>
+              <option value="Masaż dla dwojga relaksacyjny - 90 min" data-price="460" data-kwota="460">Masaż dla dwojga relaksacyjny - 90 min - 460 zł</option>
+              <option value="Masaż dla dwojga relaksacyjny - 120 min" data-price="640" data-kwota="640">Masaż dla dwojga relaksacyjny - 120 min - 640 zł</option>
+              <option value="Masaż dla dwojga zdrowotny - 60 min" data-price="360">Masaż dla dwojga zdrowotny - 60 min - 360 zł</option>
+              <option value="Masaż dla dwojga zdrowotny - 80 min" data-price="460">Masaż dla dwojga zdrowotny - 80 min - 460 zł</option>
+              <option value="Masaż dla dwojga zdrowotny - 90 min" data-price="520">Masaż dla dwojga zdrowotny - 90 min - 520 zł</option>
+              <option value="Masaż dla dwojga zdrowotny - 120 min" data-price="720">Masaż dla dwojga zdrowotny - 120 min - 720 zł</option>
+              <option value="Masaż dla dwojga relaksacyjny ciała + twarzy - 90 min" data-price="500">Masaż dla dwojga relaksacyjny ciała + twarzy - 90 min - 500 zł</option>
+              <option value="Masaż dla dwojga relaksacyjny ciała + twarzy - 120 min" data-price="640">Masaż dla dwojga relaksacyjny ciała + twarzy - 120 min - 640 zł</option>
+              <option value="Masaż dla dwojga relaksacyjny ciała + twarzy - 140 min" data-price="740">Masaż dla dwojga relaksacyjny ciała + twarzy - 140 min - 740 zł</option>
+              <option value="Masaż dla dwojga kamieniami gorącymi - 60 min" data-price="350">Masaż dla dwojga kamieniami gorącymi - 60 min - 350 zł</option>
+              <option value="Masaż dla dwojga kamieniami gorącymi - 80 min" data-price="420">Masaż dla dwojga kamieniami gorącymi - 80 min - 420 zł</option>
+              <option value="Masaż Kobido dla dwojga - 60 min" data-price="340">Masaż Kobido dla dwojga - 60 min - 340 zł</option>
+              <option value="Masaż Kobido dla dwojga - 75 min" data-price="420">Masaż Kobido dla dwojga - 75 min - 420 zł</option>
+            </optgroup>
+            <optgroup label="Masaże twarzy">
+              <option value="Masaż Kobido - 60 min" data-price="180">Masaż Kobido - 60 min - 180 zł</option>
+              <option value="Masaż Kobido - 75 min" data-price="220">Masaż Kobido - 75 min - 220 zł</option>
+              <option value="Masaż autorski skulpturalny twarzy - 80 min" data-price="250">Masaż autorski skulpturalny twarzy - 80 min - 250 zł</option>
+              <option value="Masaż mioplastyczny + transbukalny twarzy - 60 min" data-price="180">Masaż mioplastyczny + transbukalny twarzy - 60 min - 180 zł</option>
+              <option value="Masaż transbukalny twarzy - 40 min" data-price="120">Masaż transbukalny twarzy - 40 min - 120 zł</option>
+              <option value="Masaż karku + mioplastyczny twarzy - 90 min" data-price="260">Masaż karku + mioplastyczny twarzy - 90 min - 260 zł</option>
+            </optgroup>
+            <optgroup label="Masaże tajskie">
+              <option value="Masaż tajski klasyczny na matach - 60 min" data-price="180">Masaż tajski klasyczny na matach - 60 min - 180 zł</option>
+              <option value="Masaż tajski klasyczny na matach - 90 min" data-price="240">Masaż tajski klasyczny na matach - 90 min - 240 zł</option>
+              <option value="Masaż tajski stóp - 45 min" data-price="130">Masaż tajski stóp - 45 min - 130 zł</option>
+              <option value="Masaż tajski stóp + głowy - 60 min" data-price="170">Masaż tajski stóp + głowy - 60 min - 170 zł</option>
+            </optgroup>
+            <optgroup label="Masaże antycellulitowe">
+              <option value="Masaż antycellulitowy - 60 min" data-price="180">Masaż antycellulitowy - 60 min - 180 zł</option>
+              <option value="Masaż antycellulitowy - 80 min" data-price="240">Masaż antycellulitowy - 80 min - 240 zł</option>
+              <option value="Masaż antycellulitowy + presoterapia - 80 min" data-price="240">Masaż antycellulitowy + presoterapia - 80 min - 240 zł</option>
+            </optgroup>
+            <optgroup label="Zabiegi na ciało">
+              <option value="Endosfera - 20 min" data-price="90">Endosfera - 20 min - 90 zł</option>
+              <option value="Endosfera - 30 min" data-price="110">Endosfera - 30 min - 110 zł</option>
+              <option value="Endosfera - 45 min" data-price="150">Endosfera - 45 min - 150 zł</option>
+              <option value="Endosfera - pakiet 6 × 45 min" data-price="840">Endosfera - pakiet 6 × 45 min - 840 zł</option>
+              <option value="Endosfera - pakiet 10 × 45 min" data-price="1350">Endosfera - pakiet 10 × 45 min - 1350 zł</option>
+              <option value="Presoterapia - 30 min" data-price="90">Presoterapia - 30 min - 90 zł</option>
+              <option value="Presoterapia - pakiet 10 × 30 min" data-price="800">Presoterapia - pakiet 10 × 30 min - 800 zł</option>
+              <option value="Lipolaser - 20 min" data-price="50">Lipolaser - 20 min - 50 zł</option>
+              <option value="Lipolaser - 40 min" data-price="90">Lipolaser - 40 min - 90 zł</option>
+              <option value="Lipolaser - pakiet 6 × 40 min" data-price="520">Lipolaser - pakiet 6 × 40 min - 520 zł</option>
+              <option value="Lipolaser - pakiet 10 × 40 min" data-price="800">Lipolaser - pakiet 10 × 40 min - 800 zł</option>
+              <option value="Liposukcja ultradźwiękowa - 30 min" data-price="90">Liposukcja ultradźwiękowa - 30 min - 90 zł</option>
+              <option value="Kriolipoliza - 60 min" data-price="310">Kriolipoliza - 60 min - 310 zł</option>
+              <option value="Fala radiowa z vacuum - 30 min" data-price="90">Fala radiowa z vacuum - 30 min - 90 zł</option>
+              <option value="Fala radiowa z vacuum - 60 min" data-price="150">Fala radiowa z vacuum - 60 min - 150 zł</option>
+              <option value="Endermologia (LPG) - 30 min" data-price="120">Endermologia (LPG) - 30 min - 120 zł</option>
+              <option value="Endermologia (LPG) - 60 min" data-price="180">Endermologia (LPG) - 60 min - 180 zł</option>
+            </optgroup>
             <option value="inna">Inna kwota lub zabieg (wpisz poniżej)</option>
           </select>
+        </div>
+        <div class="field">
+          <label for="bk-qty">Liczba zabiegów</label>
+          <select id="bk-qty" name="qty">
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+            <option value="6">6</option>
+            <option value="7">7</option>
+            <option value="8">8</option>
+            <option value="9">9</option>
+            <option value="10">10</option>
+          </select>
+        </div>
+        <div class="field voucher-total">
+          <span class="voucher-total__l">Wartość vouchera</span>
+          <output id="bk-total" for="bk-amount bk-qty" class="voucher-total__v" aria-live="polite">170 zł</output>
         </div>
         <fieldset class="field field--full">
           <legend>Forma vouchera</legend>
@@ -442,7 +541,7 @@
         </div>
         <div class="field field--full">
           <label for="bk-note">Wiadomość</label>
-          <textarea id="bk-note" name="note" rows="4" placeholder="Inna kwota, konkretny zabieg, krótka dedykacja, data, na kiedy potrzebny…"></textarea>
+          <textarea id="bk-note" name="note" rows="4" placeholder="Inna kwota, kilka różnych zabiegów, krótka dedykacja, na kiedy potrzebny…"></textarea>
         </div>
         <div class="hp" aria-hidden="true">
           <label for="bk-company">Nazwa firmy</label>

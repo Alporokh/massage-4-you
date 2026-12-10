@@ -495,8 +495,37 @@
   var amountSelect = document.getElementById('bk-amount');
   if (amountSelect) {
     var kw = (new URLSearchParams(window.location.search).get('kwota') || '').replace(/\D/g, '');
-    if (kw && Array.prototype.some.call(amountSelect.options, function (o) { return o.value === kw; })) {
-      amountSelect.value = kw;
+    // The PL page lists every treatment (value = name, data-price, data-kwota
+    // on the popular ones); the EN page still uses plain amounts as values.
+    var pickAmount = function (k) {
+      var opt = Array.prototype.find.call(amountSelect.options, function (o) {
+        return o.getAttribute('data-kwota') === k || o.value === k;
+      });
+      if (opt) { amountSelect.value = opt.value; amountSelect.dispatchEvent(new Event('change')); }
+    };
+    if (kw) pickAmount(kw);
+
+    // "Wybierz" on the popular-amount cards
+    document.addEventListener('click', function (e) {
+      var card = e.target.closest('[data-amount]');
+      if (!card) return;
+      var qs = document.getElementById('bk-qty');
+      if (qs) qs.value = '1';
+      pickAmount(card.getAttribute('data-amount'));
+    });
+
+    // Quantity and the running total
+    var qtySelect = document.getElementById('bk-qty');
+    var totalOut = document.getElementById('bk-total');
+    if (qtySelect && totalOut) {
+      var updateTotal = function () {
+        var price = parseInt(amountSelect.selectedOptions[0].getAttribute('data-price'), 10);
+        var q = parseInt(qtySelect.value, 10) || 1;
+        totalOut.textContent = price ? (price * q) + ' zł' : 'do ustalenia';
+      };
+      amountSelect.addEventListener('change', updateTotal);
+      qtySelect.addEventListener('change', updateTotal);
+      updateTotal();
     }
   }
 
@@ -547,7 +576,16 @@
       // amount keeps the "na kwotę N zł" shape the sheet's Kwota column parses.
       var extra = [];
       var amt = (fd.get('amount') || '').trim();
-      if (amt) extra.push(/^\d+$/.test(amt) ? 'Voucher upominkowy na kwotę ' + amt + ' zł.' : 'Kwota: ' + amt + '.');
+      var amtOpt = form.querySelector('#bk-amount option:checked');
+      var unit = amtOpt && parseInt(amtOpt.getAttribute('data-price'), 10);
+      var qty = parseInt(fd.get('qty') || '1', 10) || 1;
+      if (unit) {
+        extra.push('Voucher upominkowy na kwotę ' + (unit * qty) + ' zł.');
+        extra.push('Zabieg: ' + amt + (qty > 1 ? ' × ' + qty + ' (' + qty + ' × ' + unit + ' zł)' : '') + '.');
+      } else if (amt) {
+        extra.push(/^\d+$/.test(amt) ? 'Voucher upominkowy na kwotę ' + amt + ' zł.' : 'Kwota: ' + amt + '.');
+        if (qty > 1) extra.push('Liczba zabiegów: ' + qty + '.');
+      }
       if (fd.get('format')) extra.push('Forma: ' + fd.get('format') + '.');
       if ((fd.get('recipient') || '').trim()) extra.push('Dla: ' + fd.get('recipient').trim() + '.');
       var userNote = (fd.get('note') || '').trim();
