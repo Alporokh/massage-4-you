@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Google Consent Mode v2 - defaults DENIED, set before any Google tag.
+       Required in the EEA since March 2024. -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied',
+      analytics_storage: 'denied',
+      functionality_storage: 'granted',
+      personalization_storage: 'denied',
+      security_storage: 'granted',
+      wait_for_update: 500
+    });
+  </script>
+
+  <!-- Google tag (gtag.js). Standard Consent Mode v2: the tag loads on every
+       visit, but the defaults declared above hold analytics_storage at denied,
+       so it writes no cookies and records no visit until the banner is
+       accepted - consent.js then flips it to granted. Parking the tag instead
+       kept it inert, which is why Google's own tag check could not see it. -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-KWH7YY91FW"></script>
+  <script>
+    gtag('js', new Date());
+    gtag('config', 'G-KWH7YY91FW');
+  </script>
+  <title>Kurs masażu dla początkujących Poznań - od zera, do domu | Massage 4 You</title>
+  <meta name="description" content="Kurs masażu klasycznego od zera w Poznaniu, do użytku domowego. Mini-grupa 4 osób. 2 dni za 700 zł: anatomia, plecy, kark, klatka piersiowa. 4 dni za 1200 zł: także ręce i nogi.">
+  <link rel="canonical" href="https://massage-4-you.com/kursy/kurs-masazu-dla-poczatkujacych">
+
+  <!-- Open Graph / social preview. og:image is absolute because scrapers do
+       not resolve relative paths; 1200x630 is what Facebook and LinkedIn want. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Massage 4 You">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:title" content="Kurs masażu od zera w Poznaniu - naucz się masować bliskich">
+  <meta property="og:description" content="Masaż klasyczny do użytku domowego w grupie 4 osób. 2 dni za 700 zł albo 4 dni za 1200 zł. Poznań.">
+  <meta property="og:url" content="https://massage-4-you.com/kursy/kurs-masazu-dla-poczatkujacych">
+  <meta property="og:image" content="https://massage-4-you.com/images/og-plecy-kark.jpg">
+  <meta property="og:image:alt" content="Masaż pleców i karku w studiu Massage 4 You w Poznaniu">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://massage-4-you.com/images/og-plecy-kark.jpg">
+
+  <!-- Favicon / ikony aplikacji -->
+  <link rel="icon" href="../favicon.ico" sizes="32x32">
+  <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" sizes="180x180" href="../images/apple-touch-icon.png">
+  <link rel="manifest" href="../site.webmanifest">
+  <meta name="theme-color" content="#2E4B37">
+  <meta name="apple-mobile-web-app-title" content="Massage 4 You">
+
+  <!-- self-hosted; preloaded because these two carry the first paint -->
+  <link rel="preload" href="../fonts/jost-300-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <!-- Polish needs latin-ext, and the browser only discovers it once the
+       stylesheet parses and a unicode-range matches. Every visible string
+       above the fold carries a/c/e/l/z with diacritics. -->
+  <link rel="preload" href="../fonts/jost-300-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../fonts/cormorant-garamond-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Course",
+        "@id": "https://massage-4-you.com/kursy/kurs-masazu-dla-poczatkujacych#course",
+        "name": "Kurs masażu klasycznego od podstaw (do użytku domowego)",
+        "description": "Kurs masażu klasycznego od zera do użytku domowego, w mini-grupie do 4 osób. Intensyw 2-dniowy: anatomia prostym językiem, masaż pleców, karku i klatki piersiowej. Kurs rozszerzony 4-dniowy: dodatkowo masaż rąk i nóg.",
+        "url": "https://massage-4-you.com/kursy/kurs-masazu-dla-poczatkujacych",
+        "inLanguage": "pl-PL",
+        "teaches": [
+          "Podstawy anatomii do masażu: gdzie można naciskać, a gdzie nie",
+          "Masaż pleców",
+          "Masaż karku",
+          "Masaż klatki piersiowej",
+          "Masaż rąk i nóg (kurs 4-dniowy)"
+        ],
+        "provider": {
+          "@type": "HealthAndBeautyBusiness",
+          "name": "Massage 4 You",
+          "telephone": "+48533681901",
+          "email": "massage4youpoznan@gmail.com",
+          "url": "https://massage-4-you.com/",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "ul. Janusza Zeylanda 3 lok. 1",
+            "postalCode": "60-808",
+            "addressLocality": "Poznań",
+            "addressCountry": "PL"
+          }
+        },
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Intensyw 2 dni",
+            "price": "700",
+            "priceCurrency": "PLN",
+            "category": "Paid",
+            "availability": "https://schema.org/InStock"
+          },
+          {
+            "@type": "Offer",
+            "name": "Kurs rozszerzony 4 dni",
+            "price": "1200",
+            "priceCurrency": "PLN",
+            "category": "Paid",
+            "availability": "https://schema.org/InStock"
+          }
+        ],
+        "educationalLevel": "Początkujący"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Strona główna",
+            "item": "https://massage-4-you.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Kursy",
+            "item": "https://massage-4-you.com/kursy"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Kurs masażu dla początkujących",
+            "item": "https://massage-4-you.com/kursy/kurs-masazu-dla-poczatkujacych"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Czy muszę mieć doświadczenie w masażu?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nie. Kurs jest od zera i z myślą o masażu w domu: dla partnera, rodziny albo przyjaciół. Zaczynamy od anatomii prostym językiem."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Ile kosztuje kurs masażu dla początkujących?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Intensyw 2-dniowy kosztuje 700 zł, a kurs rozszerzony 4-dniowy 1200 zł. W obu wariantach uczysz się w grupie maksymalnie 4 osób."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Czym różni się kurs 2-dniowy od 4-dniowego?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Na intensywie 2-dniowym poznajesz bezpieczną anatomię i uczysz się masażu pleców, karku i klatki piersiowej. Kurs 4-dniowy obejmuje to samo, a do tego masaż rąk i nóg."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Ile osób jest w grupie?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Najwyżej 4. Mała grupa pozwala prowadzącej podejść do każdej osoby, poprawić ułożenie dłoni i nacisk i dopilnować, żeby technika była dobrze postawiona."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Kiedy jest najbliższy termin?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Termin podajemy przy zapisie. Zadzwoń pod +48 533 681 901, napisz na WhatsAppie albo na massage4youpoznan@gmail.com, a odpiszemy z datami i szczegółami."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Gdzie odbywa się kurs?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "W Poznaniu. Dokładne miejsce i godziny podajemy grupie przed startem, razem z listą rzeczy, które warto ze sobą zabrać."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Czy to kurs dla osób, które chcą masować zawodowo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ten kurs jest pomyślany do użytku domowego. Jeśli już masujesz zawodowo, zobacz nasz kurs stretchingu i technik tkanek głębokich."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header header--solid">
+    <a href="../" class="logo">
+      <img class="logo__mark" src="../images/logo-mark-light.webp" alt="" width="44" height="32">
+      <span class="logo__word">Massage <b>4</b> You</span>
+    </a>
+    <nav class="nav">
+      <a href="../#o-nas">O nas</a>
+      <div class="menu">
+        <a href="../zabiegi/" class="menu__label">Zabiegi</a>
+        <div class="menu__panel">
+          <div class="menu__col">
+            <p class="menu__title">Masaże ciała</p>
+            <a href="../zabiegi/masaz-relaksacyjny-poznan">Masaż relaksacyjny całego ciała</a>
+            <a href="../zabiegi/masaz-zdrowotny-poznan">Masaż zdrowotny całego ciała</a>
+            <a href="../zabiegi/masaz-tkanek-glebokich-poznan">Masaż tkanek głębokich</a>
+            <a href="../zabiegi/masaz-sportowy-poznan">Masaż sportowy</a>
+            <a href="../zabiegi/drenaz-limfatyczny-poznan">Masaż drenażu limfatycznego</a>
+            <a href="../zabiegi/masaz-goracymi-kamieniami-poznan">Masaż kamieniami gorącymi</a>
+            <a href="../zabiegi/masaz-na-4-rece-poznan">Masaż na 4 ręce</a>
+            <a href="../zabiegi/masaz-plecow-i-karku-poznan">Masaż karku i pleców</a>
+            <a href="../zabiegi/masaz-biurowy-poznan">Masaż biurowy</a>
+            <a href="../zabiegi/masaz-dla-mezczyzn-poznan">Masaż dla mężczyzn</a>
+          </div>
+          <div class="menu__col">
+            <p class="menu__title">Masaże dla dwojga</p>
+            <a href="../zabiegi/masaz-dla-dwojga-poznan">Relaksacyjny dla dwojga</a>
+            <a href="../zabiegi/masaz-zdrowotny-dla-dwojga-poznan">Zdrowotny dla dwojga</a>
+            <a href="../zabiegi/masaz-ciala-i-twarzy-dla-dwojga-poznan">Ciała + twarzy dla dwojga</a>
+            <a href="../zabiegi/masaz-goracymi-kamieniami-dla-dwojga-poznan">Kamieniami gorącymi</a>
+            <a href="../zabiegi/masaz-kobido-dla-dwojga-poznan">Kobido dla dwojga</a>
+          </div>
+          <div class="menu__col">
+            <p class="menu__title">Masaże twarzy</p>
+            <a href="../zabiegi/masaz-kobido-poznan">Masaż Kobido</a>
+            <a href="../zabiegi/masaz-transbukalny-poznan">Masaż transbukalny twarzy</a>
+            <a href="../zabiegi/masaz-mioplastyczny-transbukalny-poznan">Mioplastyczny + transbukalny</a>
+            <a href="../zabiegi/masaz-autorski-skulpturalny-twarzy-poznan">Autorski skulpturalny twarzy</a>
+            <a href="../zabiegi/masaz-karku-mioplastyczny-twarzy-poznan">Karku + mioplastyczny twarzy</a>
+          </div>
+          <div class="menu__col">
+            <p class="menu__title">Masaże tajskie</p>
+            <a href="../zabiegi/masaz-tajski-poznan">Tajski klasyczny na matach</a>
+            <a href="../zabiegi/masaz-tajski-stop-poznan">Masaż tajski stóp</a>
+            <a href="../zabiegi/masaz-tajski-stop-i-glowy-poznan">Tajski stóp + głowy</a>
+          </div>
+          <div class="menu__col">
+            <p class="menu__title">Antycellulitowe</p>
+            <a href="../zabiegi/masaz-antycellulitowy-poznan">Masaż antycellulitowy</a>
+            <a href="../zabiegi/masaz-antycellulitowy-presoterapia-poznan">Antycellulitowy + presoterapia</a>
+          </div>
+          <div class="menu__col">
+            <p class="menu__title">Zabiegi na ciało</p>
+            <a href="../zabiegi/endosfera-poznan">Endosfera</a>
+            <a href="../zabiegi/presoterapia-poznan">Presoterapia</a>
+            <a href="../zabiegi/lipolaser-poznan">Lipolaser</a>
+            <a href="../zabiegi/kriolipoliza-poznan">Kriolipoliza</a>
+            <a href="../zabiegi/fala-radiowa-z-vacuum-poznan">Fala radiowa z vacuum</a>
+            <a href="../zabiegi/endermologia-poznan">Endermologia (LPG)</a>
+          </div>
+          <div class="menu__all"><a href="../zabiegi/">Wszystkie zabiegi &rarr;</a></div>
+        </div>
+      </div>
+      <a href="../cennik">Cennik</a>
+      <a href="../strefa-wiedzy/">Strefa wiedzy</a>
+      <a href="../kursy">Kursy</a>
+      <a href="../#opinie">Opinie</a>
+      <a href="../#kontakt">Kontakt</a>
+      <!-- the pill CTA is hidden on phones; this stands in inside the folded menu -->
+      <a href="../#rezerwacja" class="nav__book">Rezerwacja</a>
+    </nav>
+    <div class="lang-switch"><a href="kurs-masazu-dla-poczatkujacych" hreflang="pl" lang="pl" aria-current="true">PL</a><span aria-hidden="true">|</span><a href="../en/" hreflang="en" lang="en">EN</a></div>
+    <a href="../#rezerwacja" class="nav-cta">Rezerwacja</a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </header>
+
+  <!-- ============ BREADCRUMB ============ -->
+  <nav class="crumbs" aria-label="Ścieżka nawigacji">
+    <a href="../">Strona główna</a> &nbsp;/&nbsp;
+    <a href="../kursy">Kursy</a> &nbsp;/&nbsp;
+    <span class="here">Kurs masażu dla początkujących</span>
+  </nav>
+
+  <!-- ============ 1 · HERO ============ -->
+  <section class="sv-hero">
+    <div class="sv-hero__body">
+      <p class="eyebrow">Courses 4 You · Masaż klasyczny do domu</p>
+      <h1>Kurs masażu <i>dla początkujących</i></h1>
+      <p class="lead">Chcesz rozmasować plecy mężowi, żonie albo komuś bliskiemu, ale boisz się, że zrobisz krzywdę albo naciśniesz nie tam? Uczymy masażu klasycznego od zera, w grupie tylko 4 osób, i wychodzisz z gotowym schematem, który zastosujesz w domu od razu.</p>
+      <div class="sv-actions cta3">
+        <a href="#zapisy" class="btn btn--solid" data-placement="hero">Zapisz się</a>
+        <a href="https://wa.me/48533681901" class="btn btn--line" target="_blank" rel="noopener" data-placement="hero">WhatsApp</a>
+        <a href="tel:+48533681901" class="btn btn--line" data-placement="hero" aria-label="Zadzwoń +48 533 681 901">Zadzwoń</a>
+      </div>
+    </div>
+    <div class="sv-hero__media">
+      <img decoding="async" fetchpriority="high" src="../images/course-4-you.webp" style="--focus:32%"
+           alt="Tatiana Popytailenko pokazuje masaż pleców w studiu Massage 4 You w Poznaniu">
+    </div>
+  </section>
+
+  <!-- ============ 2 · SZYBKIE FAKTY ============ -->
+  <section class="sv-facts">
+    <div class="sv-fact"><div class="sv-fact__l">Dla kogo</div><div class="sv-fact__v">Do użytku domowego</div></div>
+    <div class="sv-fact"><div class="sv-fact__l">Poziom</div><div class="sv-fact__v">Od zera</div></div>
+    <div class="sv-fact"><div class="sv-fact__l">Grupa</div><div class="sv-fact__v">Maks. 4 osoby</div></div>
+    <div class="sv-fact"><div class="sv-fact__l">Czas</div><div class="sv-fact__v">2 lub 4 dni</div></div>
+    <div class="sv-fact"><div class="sv-fact__l">Cena</div><div class="sv-fact__v">700 zł lub 1200 zł</div></div>
+      </section>
+
+  <!-- ============ 3 · MINI-GRUPA ============ -->
+  <section class="sv-section wrap grid12 sv-about sv-about--split">
+    <div class="sv-about__copy">
+      <p class="eyebrow">O kursie</p>
+      <h2 class="h2">Dlaczego tylko 4&nbsp;osoby w&nbsp;grupie</h2>
+      <p class="lead" style="margin-top:28px;">W dużej grupie prowadzący pokazuje ruch, a potem krąży między stołami i do każdego podchodzi na chwilę. Przy czterech osobach może stanąć obok Ciebie i poprawić ułożenie dłoni, nacisk i tempo od razu, zanim zły nawyk zdąży się utrwalić.</p>
+      <p class="lead">Zaczynamy od anatomii prostym językiem: jak zbudowane są mięśnie, gdzie można naciskać, a gdzie nie wolno. Potem ćwiczysz przy stole, aż ruchy wejdą w ręce, i dostajesz schemat masażu, który powtórzysz w domu krok po kroku.</p>
+    </div>
+    <div class="sv-about__media">
+      <img decoding="async" loading="lazy" src="../images/plecy-kark.webp" alt="Masaż pleców i karku przy stole do masażu">
+      <img decoding="async" loading="lazy" src="../images/tkanki-glebokie-dlonie.webp" alt="Ułożenie dłoni na plecach podczas masażu">
+    </div>
+  </section>
+
+  <!-- ============ 4 · WARIANTY I CENY ============ -->
+  <section id="cena" class="sv-section wrap grid12 sv-price">
+    <div class="sv-price__copy">
+      <p class="eyebrow">Warianty i cena</p>
+      <h2 class="h2" style="font-size:clamp(30px,3.6vw,52px);">Ile kosztuje kurs masażu?</h2>
+      <p class="lead" style="margin-top:20px;">Dwa warianty, ta sama mała grupa. Intensyw wystarczy, żeby bezpiecznie masować plecy, kark i klatkę piersiową. Kurs rozszerzony dodaje masaż rąk i nóg, więc kończysz go z masażem całego ciała.</p>
+    </div>
+    <div class="sv-price__list">
+      <div class="sv-price__row">
+        <div><div class="sv-price__t">Intensyw - 2 dni</div><div class="sv-price__n">Bezpieczna anatomia · masaż pleców, karku i klatki piersiowej</div></div>
+        <div class="sv-price__p">700 zł</div>
+      </div>
+      <div class="sv-price__row">
+        <div><div class="sv-price__t">Kurs rozszerzony - 4 dni</div><div class="sv-price__n">Bezpieczna anatomia · masaż pleców, karku, klatki piersiowej, rąk i nóg</div></div>
+        <div class="sv-price__p">1200 zł</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 5 · PROGRAM ============ -->
+  <section id="program" class="sv-section wrap grid12 sv-benefits" style="align-items:start;">
+    <div class="sv-ben__head">
+      <p class="eyebrow">Program</p>
+      <h2 class="h2" style="font-size:clamp(30px,3.4vw,48px);">Czego się na kursie&nbsp;nauczysz</h2>
+    </div>
+    <div class="sv-ben__grid">
+      <div class="sv-ben__item"><div class="n">01</div><h3>Anatomia prostym językiem</h3><p>Jak zbudowane są mięśnie i gdzie można naciskać, a gdzie nie wolno. Bez łaciny i wkuwania, tylko to, czego potrzebujesz do bezpiecznego masażu.</p></div>
+      <div class="sv-ben__item"><div class="n">02</div><h3>Masaż pleców</h3><p>To, o co bliscy proszą najczęściej. Ćwiczysz przy stole, a prowadząca poprawia ułożenie dłoni i nacisk na bieżąco.</p></div>
+      <div class="sv-ben__item"><div class="n">03</div><h3>Kark i klatka piersiowa</h3><p>Strefa szyjno-barkowa, w której po dniu przy komputerze zbiera się najwięcej napięcia, i w której najbardziej liczy się ostrożna praca.</p></div>
+      <div class="sv-ben__item"><div class="n">04</div><h3>Masaż rąk i nóg</h3><p>Tylko w kursie rozszerzonym 4-dniowym. Razem z wcześniejszymi blokami daje masaż całego ciała.</p></div>
+    </div>
+  </section>
+
+  <!-- ============ 5b · PROWADZĄCA ============ -->
+  <section class="sv-section wrap grid12 sv-about" style="align-items:center;">
+    <div class="sv-about__copy">
+      <p class="eyebrow">Prowadząca</p>
+      <h2 class="h2">Tatiana Popytailenko</h2>
+      <p class="lead" style="margin-top:28px;">Szefowa zespołu Massage 4 You. Na co dzień masuje klientów w studiu na poznańskich Jeżycach i często słyszy: „chciałabym umieć tak rozmasować plecy jak Ty” albo „chcę masować męża, ale boję się, że zrobię mu krzywdę”.</p>
+      <p class="lead">Z tych rozmów powstał ten kurs. Pokazuje w nim to, co sama robi przy stole, w wersji, którą da się bezpiecznie powtórzyć w domu.</p>
+    </div>
+    <div class="sv-about__media">
+      <img decoding="async" loading="lazy" src="../images/team-tatiana-chef.webp" style="object-position:50% 30%;" alt="Tatiana Popytailenko - szefowa zespołu Massage 4 You i prowadząca kurs masażu">
+    </div>
+  </section>
+
+  <!-- ============ 6 · ZAPISY ============ -->
+  <section id="zapisy" class="sv-cta">
+    <p class="eyebrow">Zapisy</p>
+    <h2>Zapisz się na&nbsp;kurs</h2>
+    <p class="lead">W grupie są tylko 4 miejsca. Napisz albo zadzwoń i powiedz, który wariant wybierasz: 2 dni czy 4 dni. Odpiszemy z terminem i szczegółami.</p>
+    <div class="sv-actions">
+      <a href="https://wa.me/48533681901" class="btn btn--solid" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="tel:+48533681901" class="btn btn--outline">+48 533 681 901</a>
+      <a href="mailto:massage4youpoznan@gmail.com" class="btn btn--outline">Napisz e-mail</a>
+    </div>
+  </section>
+
+  <!-- ============ 7 · FAQ ============ -->
+  <section class="sv-section wrap sv-faq">
+    <div class="sv-faq__inner">
+      <p class="eyebrow" style="text-align:center;">FAQ</p>
+      <h2 class="h2" style="text-align:center; margin-bottom:clamp(36px,4vw,56px);">Kurs masażu - częste&nbsp;pytania</h2>
+      <div class="sv-faq__item">
+        <h3>Czy muszę mieć doświadczenie w masażu?</h3>
+        <p>Nie. Kurs jest od zera i z myślą o masażu w domu: dla partnera, rodziny albo przyjaciół. Zaczynamy od anatomii prostym językiem.</p>
+      </div>
+      <div class="sv-faq__item">
+        <h3>Ile kosztuje kurs masażu dla początkujących?</h3>
+        <p>Intensyw 2-dniowy kosztuje 700 zł, a kurs rozszerzony 4-dniowy 1200 zł. W obu wariantach uczysz się w grupie maksymalnie 4 osób.</p>
+      </div>
+      <div class="sv-faq__item">
+        <h3>Czym różni się kurs 2-dniowy od 4-dniowego?</h3>
+        <p>Na intensywie 2-dniowym poznajesz bezpieczną anatomię i uczysz się masażu pleców, karku i klatki piersiowej. Kurs 4-dniowy obejmuje to samo, a do tego masaż rąk i nóg.</p>
+      </div>
+      <div class="sv-faq__item">
+        <h3>Ile osób jest w grupie?</h3>
+        <p>Najwyżej 4. Mała grupa pozwala prowadzącej podejść do każdej osoby, poprawić ułożenie dłoni i nacisk i dopilnować, żeby technika była dobrze postawiona.</p>
+      </div>
+      <div class="sv-faq__item">
+        <h3>Kiedy jest najbliższy termin?</h3>
+        <p>Termin podajemy przy zapisie. Zadzwoń pod <a href="tel:+48533681901">+48 533 681 901</a>, napisz na <a href="https://wa.me/48533681901" target="_blank" rel="noopener">WhatsAppie</a> albo na <a href="mailto:massage4youpoznan@gmail.com">massage4youpoznan@gmail.com</a>, a odpiszemy z datami i szczegółami.</p>
+      </div>
+      <div class="sv-faq__item">
+        <h3>Gdzie odbywa się kurs?</h3>
+        <p>W Poznaniu. Dokładne miejsce i godziny podajemy grupie przed startem, razem z listą rzeczy, które warto ze sobą zabrać.</p>
+      </div>
+      <div class="sv-faq__item">
+        <h3>Czy to kurs dla osób, które chcą masować zawodowo?</h3>
+        <p>Ten kurs jest pomyślany do użytku domowego. Jeśli już masujesz zawodowo, zobacz nasz <a href="../kursy">kurs stretchingu i technik tkanek głębokich</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 8 · POWIĄZANE ============ -->
+  <section class="sv-section wrap">
+    <div class="section-head">
+      <h2 class="h2" style="font-size:clamp(28px,3.6vw,48px);">Masujesz już i&nbsp;chcesz więcej?</h2>
+      <a href="../kursy" class="link-underline">Wszystkie kursy</a>
+    </div>
+    <p class="lead" style="max-width:720px;">Dla osób, które już pracują z ciałem, prowadzimy też <a href="../kursy">kurs stretchingu i technik tkanek głębokich</a>.</p>
+  </section>
+
+  <section class="contact" style="padding-top:clamp(56px,7vh,90px);">
+    <div class="grid12">
+      <div class="contact__main">
+        <p class="eyebrow" style="color:var(--accent);">Kontakt · Rezerwacja</p>
+        <h2 class="h2" style="font-size:clamp(30px,4vw,54px);">Umów wizytę w&nbsp;naszym studiu</h2>
+        <a href="tel:+48533681901" class="contact__phone">+48 533 681 901</a><br>
+        <a href="mailto:massage4youpoznan@gmail.com" class="contact__mail">massage4youpoznan@gmail.com</a>
+      </div>
+      <div class="contact__col">
+        <div class="contact__label">Godziny otwarcia</div>
+        <div class="hours-row"><span>Pon – Czw</span><span>09:00 – 20:30</span></div>
+        <div class="hours-row"><span>Pt – Nd</span><span>09:00 – 21:00</span></div>
+      </div>
+      <div class="contact__col">
+        <div class="contact__label">Adres</div>
+        <div class="address">ul. Zeylanda 3/1<br>60-808 Poznań</div>
+        <div class="contact__label" style="margin-top:26px;">Social media</div>
+        <div class="social">
+          <a class="social__link" href="https://www.facebook.com/share/1LP7puCX4L/" target="_blank" rel="noopener">Facebook</a>
+          <a class="social__link" href="https://www.instagram.com/studio_massage__4__you/" target="_blank" rel="noopener">Instagram</a>
+          <a class="social__link" href="https://wa.me/48533681901" target="_blank" rel="noopener">WhatsApp</a>
+          <a class="social__link" href="https://booksy.com/pl-pl/235928_massage-4-you_masaz_15608_poznan" target="_blank" rel="noopener">Booksy</a>
+        </div>
+      </div>
+    </div>
+    <footer class="footer">
+      <a class="footer__lockup" href="../" aria-label="Massage 4 You - strona główna">
+        <img decoding="async" loading="lazy" class="footer__mark" src="../images/logo-mark-light.webp" alt="" width="44" height="32">
+        <span class="footer__word">Massage <b>4</b> You</span>
+        <span class="footer__tag">Healthy &amp; Relax</span>
+      </a>
+      <div class="copy">© <span data-year>2026</span> Massage 4 You · Studio masażu w Poznaniu</div>
+      <div class="copy" style="margin-top:10px;"><a href="../polityka-prywatnosci">Polityka prywatności</a> &nbsp;·&nbsp; <button type="button" data-cc-open class="linklike">Ustawienia cookies</button></div>
+      <div class="copy" style="margin-top:10px;">Realizacja: <a href="https://imarket2web.com" target="_blank" rel="noopener">imarket2web</a></div>
+    </footer>
+  </section>
+
+  <script src="../script.js"></script>
+  <!-- ============ COOKIE CONSENT ============ -->
+  <div class="cc-overlay" id="cc-overlay"></div>
+  <div class="cc" id="cc-banner" role="dialog" aria-modal="true" aria-labelledby="cc-title" aria-describedby="cc-desc">
+    <div class="cc__inner">
+      <h2 id="cc-title">Cookies na tej stronie</h2>
+      <p id="cc-desc">Używamy niezbędnych plików cookies, żeby strona działała. Za Twoją zgodą chcemy też korzystać z Google Analytics, żeby wiedzieć, które podstrony są przydatne, oraz z Google Ads, żeby mierzyć skuteczność naszych reklam. Wybór możesz zmienić w każdej chwili. Szczegóły w <a href="/polityka-prywatnosci">polityce prywatności</a>.</p>
+      <div class="cc__cats" id="cc-cats">
+        <div class="cc__cat">
+          <input type="checkbox" id="cc-necessary" checked disabled>
+          <div><label for="cc-necessary">Niezbędne</label><p>Potrzebne do działania strony i zapamiętania Twojego wyboru. Nie można ich wyłączyć.</p></div>
+        </div>
+        <div class="cc__cat">
+          <input type="checkbox" id="cc-analytics">
+          <div><label for="cc-analytics">Analityka</label><p>Google Analytics - zagregowane statystyki odwiedzin. Domyślnie wyłączone.</p></div>
+        </div>
+        <div class="cc__cat">
+          <input type="checkbox" id="cc-marketing">
+          <div><label for="cc-marketing">Marketing</label><p>Google Ads - pozwala mierzyć skuteczność reklam (rezerwacje i telefony z reklam). Domyślnie wyłączone.</p></div>
+        </div>
+      </div>
+      <div class="cc__actions">
+        <button class="cc__btn cc__btn--primary" id="cc-accept" type="button">Akceptuję wszystkie</button>
+        <button class="cc__btn cc__btn--primary" id="cc-reject" type="button">Odrzucam</button>
+        <button class="cc__btn cc__btn--quiet" id="cc-save" type="button">Zapisz wybór</button>
+      </div>
+    </div>
+  </div>
+  <script src="/consent.js"></script>
+</body>
+</html>
