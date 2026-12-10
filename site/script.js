@@ -160,8 +160,8 @@
   // content can hang off the left edge. Worked out from layout offsets, not
   // getBoundingClientRect: the panel's transform is animated, and a rect read
   // mid-transition would still include the shift being replaced.
-  var menuWrap = document.querySelector('.menu');
-  var menuPanel = menuWrap && menuWrap.querySelector('.menu__panel');
+  Array.prototype.forEach.call(document.querySelectorAll('.menu'), function (menuWrap) {
+  var menuPanel = menuWrap.querySelector('.menu__panel');
   if (menuPanel) {
     var placeMenu = function () {
       if (window.matchMedia('(max-width: 860px)').matches) {
@@ -181,6 +181,7 @@
     window.addEventListener('resize', placeMenu, { passive: true });
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(placeMenu);
   }
+  });
 
   // Transparent over the hero, solid once the page scrolls - keeps the logo
   // and the nav readable over the light sections underneath.
