@@ -1502,17 +1502,36 @@ body.bkm-open { overflow: hidden; }
   .cert__cap span { font-size: 17px; }
 }
 
-/* Partners on /kursy: text cards, 3 per row on desktop; the dashed card is a free slot */
-.partners__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(14px, 1.8vw, 24px); }
-@media (max-width: 900px) { .partners__grid { grid-template-columns: repeat(2, 1fr); } }
-@media (max-width: 560px) { .partners__grid { grid-template-columns: 1fr; } }
-.partner {
-  display: flex; flex-direction: column; gap: 6px; padding: 26px 26px 24px;
-  background: #fff; border: 1px solid rgba(46, 75, 55, .12); border-radius: 10px;
-  color: var(--ink); text-decoration: none; transition: transform .3s ease, box-shadow .3s ease;
+/* Partners section (partners-kit). Colours are variables on .pt-grid:
+   change them to match the site; nothing else needs touching. */
+.pt-grid {
+  --pt-bg: #161616; --pt-border: #2a2a2a; --pt-text: #f5f5f5; --pt-muted: #a8a8a8;
+  --pt-pill: #242424; --pt-dot: #22c55e; --pt-accent: #d4a373; --pt-logo-ring: rgba(255,255,255,.12);
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px;
 }
-a.partner:hover { transform: translateY(-3px); box-shadow: 0 22px 44px -26px rgba(46, 75, 55, .5); color: var(--ink); }
-.partner__name { font-family: var(--serif); font-size: 24px; font-weight: 500; line-height: 1.2; }
-.partner__meta { font-size: 14px; color: var(--muted); }
-.partner__url { margin-top: 8px; font-size: 12px; letter-spacing: .08em; color: var(--accent); }
-.partner--soon { align-items: center; justify-content: center; background: transparent; border-style: dashed; min-height: 128px; }
+@media (max-width: 960px) { .pt-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) { .pt-grid { grid-template-columns: 1fr; } }
+.pt-card {
+  display: flex; flex-direction: column; gap: 4px; padding: 28px 28px 24px; min-width: 0;
+  background: var(--pt-bg); border: 1px solid var(--pt-border); border-radius: 18px;
+  color: var(--pt-text); text-decoration: none; transition: transform .3s ease, box-shadow .3s ease;
+}
+a.pt-card:hover { transform: translateY(-4px); box-shadow: 0 24px 48px -28px rgba(0,0,0,.6); color: var(--pt-text); }
+a.pt-card:focus-visible { outline: 2px solid var(--pt-accent); outline-offset: 3px; }
+.pt-card__top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 22px; }
+.pt-card__logo { width: 88px; height: 88px; flex: 0 0 auto; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 1px var(--pt-logo-ring); }
+.pt-card__pill { display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px; border-radius: 999px; background: var(--pt-pill); font-size: 14px; line-height: 1; white-space: nowrap; }
+.pt-card__dot { width: 8px; height: 8px; border-radius: 50%; background: var(--pt-dot); }
+.pt-card__name { font-size: 22px; font-weight: 600; line-height: 1.25; }
+.pt-card__cat { font-size: 15px; color: var(--pt-muted); }
+.pt-card__desc { margin-top: 12px; font-size: 15px; line-height: 1.6; color: var(--pt-muted); }
+.pt-card__url { margin-top: auto; padding-top: 18px; font-size: 13px; letter-spacing: .04em; color: var(--pt-accent); }
+.pt-card--soon { align-items: center; justify-content: center; gap: 14px; min-height: 260px; background: transparent; border-style: dashed; }
+.pt-card__logo--empty { display: block; border: 1px dashed var(--pt-border); box-shadow: none; }
+/* brand colours for the partners cards on /kursy */
+.partners .pt-grid {
+  --pt-bg: var(--ink); --pt-border: rgba(246, 243, 236, .14); --pt-text: var(--cream); --pt-muted: rgba(246, 243, 236, .74);
+  --pt-pill: rgba(246, 243, 236, .1); --pt-dot: var(--accent); --pt-accent: #D9B07F; --pt-logo-ring: rgba(246, 243, 236, .2);
+}
+.partners .pt-card__name { font-family: var(--serif); font-size: 26px; font-weight: 500; }
+.partners .pt-card--soon { --pt-border: rgba(46, 75, 55, .3); --pt-muted: var(--muted); }

@@ -430,39 +430,65 @@
   </section>
 
   <!-- ============ 9 · PARTNERZY ============ -->
-  <section class="sv-section wrap partners">
+  <section id="partnerzy" class="sv-section wrap partners">
     <div class="section-head">
       <h2 class="h2" style="font-size:clamp(28px,3.6vw,48px);">Nasi partnerzy</h2>
     </div>
-    <div class="partners__grid">
-      <a href="https://permanentguru.com/" class="partner" target="_blank" rel="noopener">
-        <span class="partner__name">Permanent Guru Studio</span>
-        <span class="partner__meta">Makijaż permanentny · Poznań</span>
-        <span class="partner__url">permanentguru.com</span>
+    <div class="pt-grid">
+      <a class="pt-card" href="https://permanentguru.com/" target="_blank" rel="noopener">
+        <span class="pt-card__top">
+          <img class="pt-card__logo" src="images/partners/permanent-guru.webp" width="88" height="88" alt="Logo Permanent Guru Studio" loading="lazy" decoding="async">
+          <span class="pt-card__pill"><span class="pt-card__dot" aria-hidden="true"></span>Poznań</span>
+        </span>
+        <span class="pt-card__name">Permanent Guru Studio</span>
+        <span class="pt-card__cat">Makijaż permanentny</span>
+        <span class="pt-card__desc">Brwi metodą włoskową, usta i kreska na oku. Naturalny efekt, bezpłatna konsultacja.</span>
+        <span class="pt-card__url">permanentguru.com &#8599;</span>
       </a>
-      <a href="https://stintattoostudio.com/" class="partner" target="_blank" rel="noopener">
-        <span class="partner__name">STIN Tattoo Studio</span>
-        <span class="partner__meta">Studio tatuażu · Praga</span>
-        <span class="partner__url">stintattoostudio.com</span>
+      <a class="pt-card" href="https://stintattoostudio.com/" target="_blank" rel="noopener">
+        <span class="pt-card__top">
+          <img class="pt-card__logo" src="images/partners/stin-tattoo.webp" width="88" height="88" alt="Logo STIN Tattoo Studio" loading="lazy" decoding="async">
+          <span class="pt-card__pill"><span class="pt-card__dot" aria-hidden="true"></span>Praga</span>
+        </span>
+        <span class="pt-card__name">STIN Tattoo Studio</span>
+        <span class="pt-card__cat">Studio tatuażu</span>
+        <span class="pt-card__desc">Delikatne, minimalistyczne, ornamentalne i autorskie tatuaże na Malej Stranie w Pradze.</span>
+        <span class="pt-card__url">stintattoostudio.com &#8599;</span>
       </a>
-      <a href="https://beautymassage.cz/" class="partner" target="_blank" rel="noopener">
-        <span class="partner__name">Massage 4 Beauty</span>
-        <span class="partner__meta">Masaż twarzy i ciała · Praga</span>
-        <span class="partner__url">beautymassage.cz</span>
+      <a class="pt-card" href="https://beautymassage.cz/" target="_blank" rel="noopener">
+        <span class="pt-card__top">
+          <img class="pt-card__logo" src="images/partners/massage-4-beauty.webp" width="88" height="88" alt="Logo Massage 4 Beauty" loading="lazy" decoding="async">
+          <span class="pt-card__pill"><span class="pt-card__dot" aria-hidden="true"></span>Praga</span>
+        </span>
+        <span class="pt-card__name">Massage 4 Beauty</span>
+        <span class="pt-card__cat">Masaż twarzy i ciała</span>
+        <span class="pt-card__desc">Masaże liftingujące, bukalne, limfatyczne i klasyczne w Pradze 4. Ponad 10 lat doświadczenia.</span>
+        <span class="pt-card__url">beautymassage.cz &#8599;</span>
       </a>
-      <a href="https://costas.pl/" class="partner" target="_blank" rel="noopener">
-        <span class="partner__name">COSTAS Salon Urody</span>
-        <span class="partner__meta">Salon kosmetyczny · Poznań</span>
-        <span class="partner__url">costas.pl</span>
+      <a class="pt-card" href="https://costas.pl/" target="_blank" rel="noopener">
+        <span class="pt-card__top">
+          <img class="pt-card__logo" src="images/partners/costas.svg" width="88" height="88" alt="Logo COSTAS Salon Urody" loading="lazy" decoding="async">
+          <span class="pt-card__pill"><span class="pt-card__dot" aria-hidden="true"></span>Poznań</span>
+        </span>
+        <span class="pt-card__name">COSTAS Salon Urody</span>
+        <span class="pt-card__cat">Salon urody</span>
+        <span class="pt-card__desc">Depilacja laserowa, kosmetologia, medycyna estetyczna i fryzjer w Poznaniu.</span>
+        <span class="pt-card__url">costas.pl &#8599;</span>
       </a>
-      <a href="https://imarket2web.com/" class="partner" target="_blank" rel="noopener">
-        <span class="partner__name">imarket2web</span>
-        <span class="partner__meta">Strony internetowe i SEO</span>
-        <span class="partner__url">imarket2web.com</span>
+      <a class="pt-card" href="https://imarket2web.com/" target="_blank" rel="noopener">
+        <span class="pt-card__top">
+          <img class="pt-card__logo" src="images/partners/imarket2web.webp" width="88" height="88" alt="Logo imarket2web" loading="lazy" decoding="async">
+          <span class="pt-card__pill"><span class="pt-card__dot" aria-hidden="true"></span>Poznań</span>
+        </span>
+        <span class="pt-card__name">imarket2web</span>
+        <span class="pt-card__cat">Marketing internetowy</span>
+        <span class="pt-card__desc">Strony internetowe, lokalne SEO, widoczność w wyszukiwarkach AI i automatyzacja dla firm usługowych.</span>
+        <span class="pt-card__url">imarket2web.com &#8599;</span>
       </a>
-      <!-- free slot for the next partner: replace this div with an <a class="partner"> like the ones above -->
-      <div class="partner partner--soon" aria-hidden="true">
-        <span class="partner__meta">Wkrótce kolejny partner</span>
+      <!-- PARTNER SLOT: free place for the next partner. Replace this div with a card like the ones above. -->
+      <div class="pt-card pt-card--soon" aria-hidden="true">
+        <span class="pt-card__logo pt-card__logo--empty"></span>
+        <span class="pt-card__cat">Wkrótce kolejny partner</span>
       </div>
     </div>
   </section>
