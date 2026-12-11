@@ -1501,3 +1501,18 @@ body.bkm-open { overflow: hidden; }
   .cert__cap { font-size: 10.5px; letter-spacing: .1em; }
   .cert__cap span { font-size: 17px; }
 }
+
+/* Partners on /kursy: text cards, 3 per row on desktop; the dashed card is a free slot */
+.partners__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(14px, 1.8vw, 24px); }
+@media (max-width: 900px) { .partners__grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .partners__grid { grid-template-columns: 1fr; } }
+.partner {
+  display: flex; flex-direction: column; gap: 6px; padding: 26px 26px 24px;
+  background: #fff; border: 1px solid rgba(46, 75, 55, .12); border-radius: 10px;
+  color: var(--ink); text-decoration: none; transition: transform .3s ease, box-shadow .3s ease;
+}
+a.partner:hover { transform: translateY(-3px); box-shadow: 0 22px 44px -26px rgba(46, 75, 55, .5); color: var(--ink); }
+.partner__name { font-family: var(--serif); font-size: 24px; font-weight: 500; line-height: 1.2; }
+.partner__meta { font-size: 14px; color: var(--muted); }
+.partner__url { margin-top: 8px; font-size: 12px; letter-spacing: .08em; color: var(--accent); }
+.partner--soon { align-items: center; justify-content: center; background: transparent; border-style: dashed; min-height: 128px; }
