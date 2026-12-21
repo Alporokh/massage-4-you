@@ -326,7 +326,7 @@
     var times = ['<option value="" selected>' + tr('Bez preferencji', 'No preference') + '</option>'];
     for (var hh = 9; hh <= 20; hh++) for (var mm = 0; mm < 60; mm += 15) {
       var tt = (hh < 10 ? '0' : '') + hh + ':' + (mm ? mm : '00');
-      if (hh === 20 && mm === 15) continue;
+      if (hh === 20 && mm > 0) break;
       times.push('<option>' + tt + '</option>');
     }
     bookModal = document.createElement('div');
