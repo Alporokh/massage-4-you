@@ -24,7 +24,7 @@
     if (typeof window.gtag === 'function') window.gtag('event', name, params || {});
   }
 
-  // Lead value in PLN, re-synced with cennik.html on 2026-11-14 (single sessions
+  // Lead value in PLN, re-synced with cennik.html on 2026-12-26 (single sessions
   // only, no packages). When a price changes on the cennik page, change it here.
   var PRICES = {
     'Masaż relaksacyjny całego ciała': { '60 min': 170, '80 min': 220, '90 min': 240, '120 min': 330 },
@@ -40,15 +40,15 @@
     'Masaż karku + głowa': { '40 min': 120 },
     'Masaż biurowy': { '50 min': 140 },
     'Masaż stóp klasyczny': { '20 min': 70 },
-    'Masaż dla dwojga relaksacyjny': { '60 min': 320, '80 min': 420, '90 min': 460, '120 min': 640 },
-    'Masaż dla dwojga zdrowotny': { '60 min': 360, '80 min': 460, '90 min': 520, '120 min': 720 },
+    'Masaż dla dwojga relaksacyjny': { '60 min': 340, '80 min': 440, '90 min': 480, '120 min': 660 },
+    'Masaż dla dwojga zdrowotny': { '60 min': 380, '80 min': 480, '90 min': 540, '120 min': 720 },
     'Masaż dla dwojga relaksacyjny ciała + twarzy': { '90 min': 500, '120 min': 640, '140 min': 740 },
-    'Masaż dla dwojga kamieniami gorącymi': { '60 min': 350, '80 min': 420 },
-    'Masaż Kobido dla dwojga': { '60 min': 340, '75 min': 420 },
+    'Masaż dla dwojga kamieniami gorącymi': { '60 min': 350, '80 min': 460 },
+    'Masaż Kobido dla dwojga': { '60 min': 340, '75 min': 440 },
     'Masaż Kobido': { '60 min': 180, '75 min': 220 },
     'Masaż autorski skulpturalny twarzy': { '80 min': 250 },
     'Masaż mioplastyczny + transbukalny twarzy': { '60 min': 180 },
-    'Masaż transbukalny twarzy': { '40 min': 120 },
+    'Masaż transbukalny twarzy': { '40 min': 130 },
     'Masaż karku + mioplastyczny twarzy': { '90 min': 260 },
     'Masaż tajski klasyczny na matach': { '60 min': 180, '90 min': 240 },
     'Masaż tajski stóp': { '45 min': 130 },
