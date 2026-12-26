@@ -21,18 +21,19 @@ cennik page is the source of truth.
 ## Strony
 
 - [Strona główna](https://massage-4-you.com/): studio, zespół, galeria, formularz rezerwacji
-- [Cennik](https://massage-4-you.com/cennik): wszystkie 40 pozycji z czasem trwania i dokładną ceną
+- [Cennik](https://massage-4-you.com/cennik): wszystkie 41 pozycji z czasem trwania i dokładną ceną
 - [Zabiegi](https://massage-4-you.com/zabiegi/): pełna oferta pogrupowana w sześć kategorii
 - [Masaż relaksacyjny całego ciała](https://massage-4-you.com/zabiegi/masaz-relaksacyjny-poznan): 60/80/90/120 min, 170/220/240/330 zł
 - [Masaż zdrowotny całego ciała](https://massage-4-you.com/zabiegi/masaz-zdrowotny-poznan): 60/80/90/120 min, 190/240/270/370 zł
 - [Strefa wiedzy](https://massage-4-you.com/strefa-wiedzy/): artykuły o masażu i regeneracji
 - [Voucher na masaż](https://massage-4-you.com/voucher-na-masaz-poznan): dowolna kwota lub zabieg, PDF mailem albo papierowy, ważny 6 miesięcy
 - [Masaż dla mężczyzn](https://massage-4-you.com/zabiegi/masaz-dla-mezczyzn-poznan): sportowy, pleców i karku, tkanek głębokich, z cenami
+- [Masaż w ciąży](https://massage-4-you.com/zabiegi/masaz-w-ciazy-poznan): w pozycji na boku, 60 min, 180 zł
 - [Polityka prywatności](https://massage-4-you.com/polityka-prywatnosci)
 
 ## Zakres oferty
 
-- Masaże ciała: relaksacyjny, zdrowotny, tkanek głębokich, sportowy, drenaż limfatyczny, kamieniami gorącymi, na 4 ręce, karku, pleców, biurowy, stóp klasyczny
+- Masaże ciała: relaksacyjny, zdrowotny, tkanek głębokich, sportowy, drenaż limfatyczny, kamieniami gorącymi, na 4 ręce, karku, pleców, biurowy, stóp klasyczny, w ciąży
 - Masaże dla dwojga: relaksacyjny, zdrowotny, ciała i twarzy, kamieniami gorącymi, Kobido
 - Masaże twarzy: Kobido, autorski skulpturalny, mioplastyczny, transbukalny
 - Masaże tajskie: klasyczny na matach, stóp, stóp z głową
