@@ -1,7 +1,7 @@
 {
   "_opis": "Mapa mediow dla n8n. Klucz = numer posta z Notion. Kolejnosc w tablicy = kolejnosc slajdow.",
   "base": "https://massage-4-you.com/media-ig-3f20e0/",
-  "updated": "2026-11-28",
+  "updated": "2026-12-31",
   "posts": {
     "01": [
       "https://massage-4-you.com/media-ig-3f20e0/01/01-1_voucher-mikolajki-4x5.mp4"
@@ -108,5 +108,8 @@
     "26": [
       "https://massage-4-you.com/media-ig-3f20e0/26/26-1_kamienie-dla-dwojga-reel.mp4"
     ]
+  },
+  "covers": {
+    "26": "https://massage-4-you.com/media-ig-3f20e0/26/26-0_okladka-reel.jpg"
   }
 }
